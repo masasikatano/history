@@ -40,6 +40,16 @@
     "sourceUrl": "https://www.uscc.gov/sites/default/files/Research/China%E2%80%99s%20Stock%20Market%20Collapse%20and%20Government%E2%80%99s%20Response.pdf"
   },
   {
+    "start": "2016-02-01",
+    "end": "2016-07-07",
+    "title": "有事の円買い・Brexitショック",
+    "series": [
+      "usdjpy"
+    ],
+    "source": "ドル円は 2016-02-01 の 121.3 円から 2016-07-07 に 100.8 円まで下落。中国株動揺・原油安・マイナス金利導入後のリスクオフによる円高が続き、06-23 の英 EU 離脱投票で一段の円高に",
+    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/2016-07-mpr-part2.htm"
+  },
+  {
     "start": "2016-08-23",
     "end": "2017-01-19",
     "title": "トランプ景気期待による円安",
@@ -97,6 +107,16 @@
       "sp500"
     ],
     "source": "S&P 500 correction in Q4 2018 amid Fed rate hikes and trade tensions; also called Christmas Eve massacre",
+    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/2018-07-mpr-part2.htm"
+  },
+  {
+    "start": "2018-10-02",
+    "end": "2019-01-01",
+    "title": "クリスマスショック",
+    "series": [
+      "nikkei"
+    ],
+    "source": "日経平均は 2018-10-02 の 24270 円から 2018-12-25 に 19155 円まで下落。米利上げと貿易摩擦への懸念による年末株安",
     "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/2018-07-mpr-part2.htm"
   },
   {
@@ -284,5 +304,25 @@
     ],
     "source": "Nikkei peak 25 Jun 2026; AI/semiconductor unwind led by Kioxia (limit-down 28 Jul); Nikkei vs TOPIX divergence",
     "sourceUrl": "https://www.reuters.com/world/asia-pacific/japans-nikkei-slides-into-correction-zone-tech-selloff-middle-east-conflict-2026-07-17/"
+  },
+  {
+    "start": "2026-10-06",
+    "end": "2026-11-20",
+    "title": "NVIDIAショック",
+    "series": [
+      "sp500"
+    ],
+    "source": "Nvidia peaked at $239.24 on 6 Oct 2026, then fell ~47% by 20 Nov on leadership turmoil (CEO resignation 12 Nov, reinstated 23 Nov); Nasdaq-100 briefly -20% as AI stocks sold off",
+    "sourceUrl": "https://www.fool.com/investing/2026/11/29/nvidia-stock-fell-below-usd150-again-even-with-jensen-huang-back-is-it-a-bargain-buy/"
+  },
+  {
+    "start": "2026-10-06",
+    "end": "2026-11-20",
+    "title": "NVIDIAショック",
+    "series": [
+      "vix"
+    ],
+    "source": "Nvidia peaked at $239.24 on 6 Oct 2026, then fell ~47% by 20 Nov on leadership turmoil (CEO resignation 12 Nov, reinstated 23 Nov); VIX spiked to 35.9 on 20 Nov",
+    "sourceUrl": "https://www.fool.com/investing/2026/11/29/nvidia-stock-fell-below-usd150-again-even-with-jensen-huang-back-is-it-a-bargain-buy/"
   }
 ]
