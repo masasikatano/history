@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 scripts/fetch_data.py)",
+      "Bash(python3 -m unittest discover -s tests)",
+      "Bash(node --test tests/test_detections.mjs)",
+      "Bash(python3 -m http.server *)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Bash(cat .env*)"
+    ]
+  }
+}
