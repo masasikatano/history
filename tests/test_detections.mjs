@@ -8,6 +8,7 @@ import {
   mergeOverlappingEpisodes,
   detectSeries,
 } from "../docs/js/analytics/detections.js";
+import { episodeTitlesAtDate } from "../docs/js/renderers/chart.js";
 
 const day = (n) => `2020-01-${String(n).padStart(2, "0")}`;
 const pts = (values, start = 1) => values.map((value, i) => ({ date: day(start + i), value }));
@@ -76,5 +77,34 @@ describe("detectSeries", () => {
     assert.equal(fx.length, 1);
     assert.equal(fx[0].series, "usdjpy");
     assert.deepEqual(detectSeries("unknown", pts([1, 2]), "daily"), []);
+  });
+});
+
+describe("episodeTitlesAtDate", () => {
+  const dets = [{ start: "2018-10-02", end: "2020-07-31", kind: "drawdown", magnitude: 0.3, series: "nikkei" }];
+  const events = [
+    { start: "2018-10-02", end: "2019-01-01", title: "クリスマスショック", series: ["nikkei"] },
+    { start: "2020-02-19", end: "2020-03-23", title: "コロナショック", series: ["nikkei"] },
+  ];
+
+  it("shows episode titles anywhere inside the band", () => {
+    // Mid-2019: inside the episode but outside every event period.
+    assert.deepEqual(episodeTitlesAtDate(dets, events, "nikkei", "2019-06-01"), [
+      "クリスマスショック",
+      "コロナショック",
+    ]);
+  });
+
+  it("falls back to date match outside episodes", () => {
+    const later = [
+      ...events,
+      { start: "2021-01-01", end: "2021-12-31", title: "年明けの何か", series: ["nikkei"] },
+    ];
+    assert.deepEqual(episodeTitlesAtDate(dets, later, "nikkei", "2021-06-01"), ["年明けの何か"]);
+    assert.deepEqual(episodeTitlesAtDate(dets, events, "nikkei", "2021-06-01"), []);
+  });
+
+  it("ignores other series", () => {
+    assert.deepEqual(episodeTitlesAtDate(dets, events, "sp500", "2019-06-01"), []);
   });
 });

@@ -6,7 +6,6 @@
   --accent: #c9a227;
   --line: #2a3542;
   --band: rgba(201, 162, 39, 0.22);
-  --band-active: rgba(220, 80, 70, 0.28);
   --link: #8ec8ff;
 }
 
@@ -105,22 +104,13 @@ header h1 {
   margin: 0;
 }
 
-.event-list button {
-  width: 100%;
-  text-align: left;
+.event-list li {
   background: var(--panel);
   color: var(--text);
   border: 1px solid var(--line);
   border-radius: 8px;
   padding: 0.7rem 0.9rem;
   margin: 0.4rem 0;
-  cursor: pointer;
-  font: inherit;
-}
-
-.event-list button:hover,
-.event-list button.active {
-  border-color: var(--accent);
 }
 
 .event-list .when {

@@ -1,42 +1,14 @@
 [
   {
-    "start": "2014-08-07",
-    "end": "2015-01-21",
-    "title": "追加緩和による円安（2014〜15年）",
-    "series": [
-      "usdjpy"
-    ],
-    "source": "BOJ expanded QQE in October 2014; oil-price decline; yen depreciation through early 2015",
-    "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2014/k141031a.pdf"
-  },
-  {
     "start": "2015-05-21",
-    "end": "2016-02-16",
-    "title": "チャイナ・ショック（2015）、上海サーキットブレーカー混乱（2016）",
-    "series": [
-      "sp500"
-    ],
-    "source": "S&P 500 drawdown from peak 21 May 2015 to 11 Feb 2016 trough amid Shanghai stock market turbulence and Jan 2016 circuit-breaker chaos",
-    "sourceUrl": "https://www.uscc.gov/sites/default/files/Research/China%E2%80%99s%20Stock%20Market%20Collapse%20and%20Government%E2%80%99s%20Response.pdf"
-  },
-  {
-    "start": "2015-05-28",
-    "end": "2015-09-04",
-    "title": "チャイナ・ショック（2015）",
-    "series": [
-      "vix"
-    ],
-    "source": "Shanghai stock market turbulence summer 2015; VIX spike as Chinese slowdown fears spread",
-    "sourceUrl": "https://www.uscc.gov/sites/default/files/Research/China%E2%80%99s%20Stock%20Market%20Collapse%20and%20Government%E2%80%99s%20Response.pdf"
-  },
-  {
-    "start": "2015-06-24",
     "end": "2017-04-21",
     "title": "チャイナ・ショック（2015）、上海サーキットブレーカー混乱（2016）",
     "series": [
+      "sp500",
+      "vix",
       "nikkei"
     ],
-    "source": "Shanghai stock market turbulence summer 2015; China slowdown spillovers to regional equities",
+    "source": "S&P 500 drawdown from peak 21 May 2015 to 11 Feb 2016 trough amid Shanghai stock market turbulence and Jan 2016 circuit-breaker chaos / Shanghai stock market turbulence summer 2015; China slowdown spillovers to regional equities",
     "sourceUrl": "https://www.uscc.gov/sites/default/files/Research/China%E2%80%99s%20Stock%20Market%20Collapse%20and%20Government%E2%80%99s%20Response.pdf"
   },
   {
@@ -64,10 +36,11 @@
     "end": "2018-04-10",
     "title": "VIXショック",
     "series": [
+      "sp500",
       "vix"
     ],
-    "source": "Prolonged low volatility unwind; 5 Feb 2018 VIX spike and inverse-VIX ETP termination",
-    "sourceUrl": "https://en.wikipedia.org/wiki/2018_VIX_event"
+    "source": "Prolonged low volatility unwind; 5 Feb 2018 VIX spike and inverse-VIX ETP termination / S&P 500 fell from peak 26 Jan 2018 to 8 Feb 2018 trough during the 5 Feb 2018 VIX spike and short-volatility unwind",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2018_VIX_event / https://www.bis.org/publications/equity-market-turbulence-5-february-role-exchange-traded-volatility-products"
   },
   {
     "start": "2018-01-23",
@@ -80,43 +53,15 @@
     "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/2018-07-mpr-part2.htm"
   },
   {
-    "start": "2018-01-26",
-    "end": "2018-04-02",
-    "title": "VIXショック",
-    "series": [
-      "sp500"
-    ],
-    "source": "S&P 500 fell from peak 26 Jan 2018 to 8 Feb 2018 trough during the 5 Feb 2018 VIX spike and short-volatility unwind",
-    "sourceUrl": "https://www.bis.org/publications/equity-market-turbulence-5-february-role-exchange-traded-volatility-products"
-  },
-  {
     "start": "2018-07-18",
-    "end": "2018-12-31",
-    "title": "クリスマスショック",
-    "series": [
-      "vix"
-    ],
-    "source": "VIX surge in Q4 2018 amid Fed rate hikes and trade tensions; equity correction into year-end",
-    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/2018-07-mpr-part2.htm"
-  },
-  {
-    "start": "2018-09-01",
     "end": "2019-01-01",
     "title": "クリスマスショック",
     "series": [
-      "sp500"
-    ],
-    "source": "S&P 500 correction in Q4 2018 amid Fed rate hikes and trade tensions; also called Christmas Eve massacre",
-    "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/2018-07-mpr-part2.htm"
-  },
-  {
-    "start": "2018-10-02",
-    "end": "2019-01-01",
-    "title": "クリスマスショック",
-    "series": [
+      "sp500",
+      "vix",
       "nikkei"
     ],
-    "source": "日経平均は 2018-10-02 の 24270 円から 2018-12-25 に 19155 円まで下落。米利上げと貿易摩擦への懸念による年末株安",
+    "source": "VIX surge in Q4 2018 amid Fed rate hikes and trade tensions; equity correction into year-end / S&P 500 correction in Q4 2018 amid Fed rate hikes and trade tensions; also called Christmas Eve massacre / 日経平均は 2018-10-02 の 24270 円から 2018-12-25 に 19155 円まで下落。米利上げと貿易摩擦への懸念による年末株安",
     "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/2018-07-mpr-part2.htm"
   },
   {
@@ -124,22 +69,13 @@
     "end": "2020-05-15",
     "title": "コロナショック",
     "series": [
-      "vix"
-    ],
-    "source": "VIX spike from late 2019 through COVID-19 market turmoil; peak volatility in March 2020",
-    "sourceUrl": "https://www.federalreservehistory.org/essays/coronavirus-covid-19-pandemic"
-  },
-  {
-    "start": "2020-02-19",
-    "end": "2020-03-23",
-    "title": "コロナショック",
-    "series": [
       "sp500",
+      "vix",
       "nikkei",
       "usdjpy",
       "us10y"
     ],
-    "source": "S&P 500 peak 19 Feb 2020; trough 23 Mar 2020",
+    "source": "VIX spike from late 2019 through COVID-19 market turmoil; peak volatility in March 2020 / S&P 500 peak 19 Feb 2020; trough 23 Mar 2020",
     "sourceUrl": "https://www.federalreservehistory.org/essays/coronavirus-covid-19-pandemic"
   },
   {
@@ -158,20 +94,11 @@
     "title": "The Great Tightening",
     "series": [
       "sp500",
-      "nikkei"
-    ],
-    "source": "Inflation surge and rapid Fed tightening; global equity bear market 2022",
-    "sourceUrl": "https://www.federalreserve.gov/publications/2022-ar-monetary-policy.htm"
-  },
-  {
-    "start": "2022-01-13",
-    "end": "2022-11-09",
-    "title": "The Great Tightening",
-    "series": [
+      "nikkei",
       "usdjpy",
       "us10y"
     ],
-    "source": "Inflation surge and Fed hiking cycle from 2022; BOJ YCC kept Japanese yields pinned, widening the US–Japan rate gap. USD/JPY and UST 10Y both advanced in two legs around a mid-year pause. Yen-buying intervention in Sep–Oct 2022 is a separate USD/JPY event, not a driver of the UST move",
+    "source": "Inflation surge and rapid Fed tightening; global equity bear market 2022 / Inflation surge and Fed hiking cycle from 2022; BOJ YCC kept Japanese yields pinned, widening the US–Japan rate gap. USD/JPY and UST 10Y both advanced in two legs around a mid-year pause. Yen-buying intervention in Sep–Oct 2022 is a separate USD/JPY event, not a driver of the UST move",
     "sourceUrl": "https://www.federalreserve.gov/publications/2022-ar-monetary-policy.htm"
   },
   {
@@ -209,9 +136,11 @@
     "end": "2024-08-07",
     "title": "令和のブラックマンデー",
     "series": [
-      "vix"
+      "vix",
+      "nikkei",
+      "usdjpy"
     ],
-    "source": "Yen carry unwind and global risk-off; VIX spike ahead of the 5 Aug 2024 Nikkei crash",
+    "source": "Yen carry unwind and global risk-off; VIX spike ahead of the 5 Aug 2024 Nikkei crash / BOJ hike 31 Jul 2024 and yen carry unwind; Nikkei record one-day drop 5 Aug 2024 (also called Reiwa Black Monday)",
     "sourceUrl": "https://www.bis.org/publ/bisbull90.htm"
   },
   {
@@ -222,17 +151,6 @@
       "usdjpy"
     ],
     "source": "Yen-funded carry build-up; USD/JPY rose through 160 in June–July 2024 as the US–Japan rate gap stayed wide",
-    "sourceUrl": "https://www.bis.org/publ/bisbull90.htm"
-  },
-  {
-    "start": "2024-07-31",
-    "end": "2024-08-06",
-    "title": "令和のブラックマンデー",
-    "series": [
-      "nikkei",
-      "usdjpy"
-    ],
-    "source": "BOJ hike 31 Jul 2024 and yen carry unwind; Nikkei record one-day drop 5 Aug 2024 (also called Reiwa Black Monday)",
     "sourceUrl": "https://www.bis.org/publ/bisbull90.htm"
   },
   {
@@ -250,59 +168,32 @@
     "end": "2025-04-21",
     "title": "トランプ関税ショック（2025）",
     "series": [
-      "vix"
-    ],
-    "source": "VIX elevated from late 2024 through the Apr 2025 'Liberation Day' tariff announcements and partial pause",
-    "sourceUrl": "https://en.wikipedia.org/wiki/2025_stock_market_crash"
-  },
-  {
-    "start": "2025-02-01",
-    "end": "2025-04-09",
-    "title": "トランプ関税ショック（2025）",
-    "series": [
-      "sp500"
-    ],
-    "source": "Tariff announcements on Canada, Mexico and China in early 2025; Trump 'Liberation Day' reciprocal tariffs on 2 Apr 2025; S&P 500 correction and partial tariff pause on 9 Apr",
-    "sourceUrl": "https://en.wikipedia.org/wiki/2025_stock_market_crash"
-  },
-  {
-    "start": "2025-04-02",
-    "end": "2025-04-09",
-    "title": "トランプ関税ショック（2025）",
-    "series": [
+      "sp500",
+      "vix",
       "nikkei"
     ],
-    "source": "Trump 'Liberation Day' reciprocal tariffs announced 2 Apr 2025; global equity crash; Nikkei trough 7 Apr; Trump paused most tariffs 9 Apr",
+    "source": "VIX elevated from late 2024 through the Apr 2025 'Liberation Day' tariff announcements and partial pause / Tariff announcements on Canada, Mexico and China in early 2025; Trump 'Liberation Day' reciprocal tariffs on 2 Apr 2025; S&P 500 correction and partial tariff pause on 9 Apr / Trump 'Liberation Day' reciprocal tariffs announced 2 Apr 2025; global equity crash; Nikkei trough 7 Apr; Trump paused most tariffs 9 Apr",
     "sourceUrl": "https://en.wikipedia.org/wiki/2025_stock_market_crash"
   },
   {
     "start": "2026-01-02",
-    "end": "2026-03-30",
-    "title": "イラン戦争ショック（2026）",
-    "series": [
-      "vix"
-    ],
-    "source": "US–Israel strikes on Iran from late February 2026; oil shock and risk-off drove a sustained VIX spike",
-    "sourceUrl": "https://www.tradingview.com/news/invezz:faaed0905094b:0-from-best-to-worst-how-nikkei-s-2026-rally-collapsed-with-iran-war/"
-  },
-  {
-    "start": "2026-02-27",
     "end": "2026-04-02",
     "title": "イラン戦争ショック（2026）",
     "series": [
+      "vix",
       "nikkei"
     ],
-    "source": "US–Israel strikes on Iran from 28 Feb 2026; Hormuz disruption and oil shock; Nikkei was among the hardest-hit major indices",
+    "source": "US–Israel strikes on Iran from late February 2026; oil shock and risk-off drove a sustained VIX spike / US–Israel strikes on Iran from 28 Feb 2026; Hormuz disruption and oil shock; Nikkei was among the hardest-hit major indices",
     "sourceUrl": "https://www.tradingview.com/news/invezz:faaed0905094b:0-from-best-to-worst-how-nikkei-s-2026-rally-collapsed-with-iran-war/"
   },
   {
     "start": "2026-06-25",
-    "end": "2026-08-04",
-    "title": "キオクシア・コアウィーブ・CXMTショック",
+    "end": "2026-11-20",
+    "title": "キオクシア・コアウィーブ・CXMT・NVIDIAショック",
     "series": [
       "nikkei"
     ],
-    "source": "Nikkei peak 25 Jun 2026; AI/semiconductor unwind led by Kioxia (limit-down 28 Jul); Nikkei vs TOPIX divergence",
+    "source": "日経平均は 2026-06-25 の 72366 円から 2026-11-20 に 56436 円まで下落。夏場はキオクシア主導の半導体株安、10〜11月は NVIDIA ショックに連動した AI 株売り",
     "sourceUrl": "https://www.reuters.com/world/asia-pacific/japans-nikkei-slides-into-correction-zone-tech-selloff-middle-east-conflict-2026-07-17/"
   },
   {
@@ -310,19 +201,10 @@
     "end": "2026-11-20",
     "title": "NVIDIAショック",
     "series": [
-      "sp500"
-    ],
-    "source": "Nvidia peaked at $239.24 on 6 Oct 2026, then fell ~47% by 20 Nov on leadership turmoil (CEO resignation 12 Nov, reinstated 23 Nov); Nasdaq-100 briefly -20% as AI stocks sold off",
-    "sourceUrl": "https://www.fool.com/investing/2026/11/29/nvidia-stock-fell-below-usd150-again-even-with-jensen-huang-back-is-it-a-bargain-buy/"
-  },
-  {
-    "start": "2026-10-06",
-    "end": "2026-11-20",
-    "title": "NVIDIAショック",
-    "series": [
+      "sp500",
       "vix"
     ],
-    "source": "Nvidia peaked at $239.24 on 6 Oct 2026, then fell ~47% by 20 Nov on leadership turmoil (CEO resignation 12 Nov, reinstated 23 Nov); VIX spiked to 35.9 on 20 Nov",
+    "source": "Nvidia peaked at $239.24 on 6 Oct 2026, then fell ~47% by 20 Nov on leadership turmoil (CEO resignation 12 Nov, reinstated 23 Nov); Nasdaq-100 briefly -20% as AI stocks sold off / Nvidia peaked at $239.24 on 6 Oct 2026, then fell ~47% by 20 Nov on leadership turmoil (CEO resignation 12 Nov, reinstated 23 Nov); VIX spiked to 35.9 on 20 Nov",
     "sourceUrl": "https://www.fool.com/investing/2026/11/29/nvidia-stock-fell-below-usd150-again-even-with-jensen-huang-back-is-it-a-bargain-buy/"
   }
 ]
