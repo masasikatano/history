@@ -1,0 +1,67 @@
+"""Series catalog: IDs, names, sources, licenses. Single source of truth."""
+
+from __future__ import annotations
+
+SERIES = [
+    {
+        "id": "sp500",
+        "name": "S&P500",
+        "kind": "yahoo",
+        "yahoo_symbol": "%5EGSPC",
+        "frequency": "daily",
+        "source": "Yahoo Finance (^GSPC)",
+        "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+        "license": "Yahoo Finance から取得した遅行データ。再利用は各社の利用規約に従う。",
+    },
+    {
+        "id": "nikkei",
+        "name": "日経平均",
+        "kind": "fred",
+        "fred_id": "NIKKEI225",
+        "frequency": "daily",
+        "source": "Nikkei Industry Research Institute via FRED (NIKKEI225)",
+        "sourceUrl": "https://fred.stlouisfed.org/series/NIKKEI225",
+        "license": "FRED 利用規約に従う。出典明示。",
+    },
+    {
+        "id": "usdjpy",
+        "name": "ドル円",
+        "kind": "yahoo",
+        "yahoo_symbol": "JPY=X",
+        "frequency": "daily",
+        "weekdays_only": True,
+        "source": "Yahoo Finance (JPY=X)",
+        "sourceUrl": "https://finance.yahoo.com/quote/JPYX%3DX/history/",
+        "license": "Yahoo Finance から取得した遅行データ。再利用は各社の利用規約に従う。",
+    },
+    {
+        "id": "us10y",
+        "name": "米10年国債利回り",
+        "kind": "fred",
+        "fred_id": "DGS10",
+        "frequency": "daily",
+        "source": "Board of Governors of the Federal Reserve System via FRED (DGS10)",
+        "sourceUrl": "https://fred.stlouisfed.org/series/DGS10",
+        "license": "FRED 利用規約に従う。出典明示。",
+    },
+    {
+        "id": "jp10y",
+        "name": "日本国債10年物金利",
+        "kind": "fred",
+        "fred_id": "IRLTLT01JPM156N",
+        "frequency": "monthly",
+        "source": "Organization for Economic Co-operation and Development via FRED (IRLTLT01JPM156N)",
+        "sourceUrl": "https://fred.stlouisfed.org/series/IRLTLT01JPM156N",
+        "license": "FRED 利用規約に従う。出典明示。",
+    },
+    {
+        "id": "vix",
+        "name": "VIX",
+        "kind": "fred",
+        "fred_id": "VIXCLS",
+        "frequency": "daily",
+        "source": "Chicago Board Options Exchange via FRED (VIXCLS)",
+        "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS",
+        "license": "FRED 利用規約に従う。出典明示。",
+    },
+]

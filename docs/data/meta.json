@@ -1,6 +1,6 @@
 {
-  "snapshotDate": "2026-10-29",
-  "note": "系列ごとに取得可能な最長期間。補間・つなぎはしない。",
+  "snapshotDate": "2026-12-03",
+  "note": "2015年以降。補間・つなぎはしない。",
   "sources": [
     {
       "id": "sp500",
@@ -10,8 +10,8 @@
       "license": "Yahoo Finance から取得した遅行データ。再利用は各社の利用規約に従う。",
       "frequency": "daily",
       "start": "2015-01-02",
-      "end": "2026-10-28",
-      "count": 2973
+      "end": "2026-12-02",
+      "count": 2997
     },
     {
       "id": "nikkei",
@@ -20,31 +20,20 @@
       "sourceUrl": "https://fred.stlouisfed.org/series/NIKKEI225",
       "license": "FRED 利用規約に従う。出典明示。",
       "frequency": "daily",
-      "start": "1949-05-16",
-      "end": "2026-10-28",
-      "count": 19228
-    },
-    {
-      "id": "japan_stock",
-      "name": "日本株価指数（OECD）",
-      "source": "OECD via FRED (SPASTT01JPM661N)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/SPASTT01JPM661N",
-      "license": "FRED 利用規約に従う。出典明示。",
-      "frequency": "monthly",
-      "start": "1959-01-01",
-      "end": "2026-09-01",
-      "count": 813
+      "start": "2015-01-05",
+      "end": "2026-12-02",
+      "count": 2910
     },
     {
       "id": "usdjpy",
       "name": "ドル円",
-      "source": "Board of Governors of the Federal Reserve System via FRED (DEXJPUS)",
-      "sourceUrl": "https://fred.stlouisfed.org/series/DEXJPUS",
-      "license": "FRED 利用規約に従う。出典明示。",
+      "source": "Yahoo Finance (JPY=X)",
+      "sourceUrl": "https://finance.yahoo.com/quote/JPYX%3DX/history/",
+      "license": "Yahoo Finance から取得した遅行データ。再利用は各社の利用規約に従う。",
       "frequency": "daily",
-      "start": "1971-01-04",
-      "end": "2026-10-23",
-      "count": 13989
+      "start": "2015-01-01",
+      "end": "2026-12-03",
+      "count": 2738
     },
     {
       "id": "us10y",
@@ -53,9 +42,9 @@
       "sourceUrl": "https://fred.stlouisfed.org/series/DGS10",
       "license": "FRED 利用規約に従う。出典明示。",
       "frequency": "daily",
-      "start": "1962-01-02",
-      "end": "2026-10-27",
-      "count": 16190
+      "start": "2015-01-02",
+      "end": "2026-12-01",
+      "count": 2979
     },
     {
       "id": "jp10y",
@@ -64,9 +53,9 @@
       "sourceUrl": "https://fred.stlouisfed.org/series/IRLTLT01JPM156N",
       "license": "FRED 利用規約に従う。出典明示。",
       "frequency": "monthly",
-      "start": "1989-01-01",
-      "end": "2026-09-01",
-      "count": 453
+      "start": "2015-01-01",
+      "end": "2026-10-01",
+      "count": 142
     },
     {
       "id": "vix",
@@ -75,9 +64,9 @@
       "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS",
       "license": "FRED 利用規約に従う。出典明示。",
       "frequency": "daily",
-      "start": "1990-01-02",
-      "end": "2026-10-27",
-      "count": 9304
+      "start": "2015-01-02",
+      "end": "2026-12-01",
+      "count": 3030
     }
   ],
   "disclaimer": "本サイトは学習用の歴史的チャートです。投資助言、売買推奨、ポートフォリオ提案ではありません。ライブ価格は表示しません。"

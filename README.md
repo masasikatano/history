@@ -1,8 +1,6 @@
 # 長期マクロ履歴
 
-歴史学習用の静的サイトです。S&P500、日経平均、日本株価指数（OECD）、ドル円、米10年国債利回り、日本国債10年物金利、VIX を、チャート上は 2015年1月以降で揃えて示します。保管データは系列ごとの最長期間です。投資助言ではありません。
-
-仕様は [`spec.md`](spec.md) を参照してください。
+歴史学習用の静的サイトです。S&P500、日経平均、ドル円、米10年国債利回り、日本国債10年物金利、VIX を、2015年1月以降で揃えて示します。保管データも 2015年以降です。投資助言ではありません。
 
 ## GitHub Pages
 
@@ -18,7 +16,7 @@ python3 -m http.server 8000
 ```
 
 - トップ: http://localhost:8000/index.html
-- 保有期間別リターン分布（S&P500）: http://localhost:8000/holding.html
+- 保有期間別リターン分布（S&P500・日経平均）: http://localhost:8000/holding.html
 
 `file://` で直接開くと JSON の `fetch` がブラウザにブロックされて表示できないため、必ず HTTP 経由で開いてください。
 
@@ -38,18 +36,33 @@ python3 scripts/fetch_data.py
 
 上書きされるファイルは次のとおりです。
 
-- `docs/data/sp500.json` — Yahoo Finance `^GSPC`。2015-01-01 以降の日次
-- `docs/data/nikkei.json` — FRED `NIKKEI225`
-- `docs/data/japan_stock.json` — FRED `SPASTT01JPM661N`（月次）
-- `docs/data/usdjpy.json` — FRED `DEXJPUS`
-- `docs/data/us10y.json` — FRED `DGS10`
-- `docs/data/jp10y.json` — FRED `IRLTLT01JPM156N`（月次）
-- `docs/data/vix.json` — FRED `VIXCLS`
+- `docs/data/sp500.json` — Yahoo Finance `^GSPC`（日次）
+- `docs/data/nikkei.json` — FRED `NIKKEI225`（2015年以降のみ保持）
+- `docs/data/usdjpy.json` — Yahoo Finance `JPY=X`（日次、土日を除く）
+- `docs/data/us10y.json` — FRED `DGS10`（2015年以降のみ保持）
+- `docs/data/jp10y.json` — FRED `IRLTLT01JPM156N`（月次、2015年以降のみ保持）
+- `docs/data/vix.json` — FRED `VIXCLS`（2015年以降のみ保持）
 - `docs/data/meta.json` — 取得日と各系列の開始・終了・件数
 
-`events.json` が既にあれば残します。無いときだけ既定の事件リストを書きます。系列の補間やつなぎはしません。月次系列と FRED の日次系列は、公表ラグで取得日まで届かないことがあります。
+`events.json` が既にあれば残します。無いときだけ既定の事件リストを書きます。系列の補間やつなぎはしません。取得時に 2015年より前の点は捨てます。月次系列と FRED の日次系列は、公表ラグで取得日まで届かないことがあります。
 
 GitHub Pages に出すときは `docs/data/` の変更をコミットして push します。定期自動更新はしません。表示の確認は「ローカルでの確認」のとおりです。
+
+## 構成とテスト
+
+JS は ES モジュール分割です（`docs/js/`）。`index.html` は `type="module"` で読み込みます。
+
+- `docs/js/app.js` — 読み込み → 検出 → 描画のオーケストレータ
+- `docs/js/config/series.js` — 系列カタログ（順序・種別・単位・閾値）
+- `docs/js/models/series.js` — 表示窓・頻度別窓の問い合わせ
+- `docs/js/analytics/detections.js` — 純粋な検出ロジック
+- `docs/js/renderers/` — `chart.js`・`timeline.js`・`footer.js`
+- `scripts/` — `fetch_data.py`（エントリポイント）、`series_config.py`（系列定義）、`output.py`（JSON 書き出し）、`sources/`（FRED・Yahoo 取得）
+
+```bash
+python3 -m unittest discover -s tests   # Python テスト
+node --test tests/test_detections.mjs   # JS 検出テスト
+```
 
 ## 出典とライセンス
 
@@ -57,8 +70,7 @@ GitHub Pages に出すときは `docs/data/` の変更をコミットして push
 |------|------|------|
 | S&P500 | [Yahoo Finance `^GSPC`](https://finance.yahoo.com/quote/%5EGSPC/history/)（日次、2015年〜） | Yahoo Finance 利用規約に従う。 |
 | 日経平均 | FRED [`NIKKEI225`](https://fred.stlouisfed.org/series/NIKKEI225) | [FRED 利用規約](https://fred.stlouisfed.org/legal/) |
-| 日本株価指数（OECD） | FRED [`SPASTT01JPM661N`](https://fred.stlouisfed.org/series/SPASTT01JPM661N) | 同上 |
-| ドル円 | FRED [`DEXJPUS`](https://fred.stlouisfed.org/series/DEXJPUS) | 同上 |
+| ドル円 | [Yahoo Finance `JPY=X`](https://finance.yahoo.com/quote/JPYX%3DX/history/) | Yahoo Finance 利用規約に従う。 |
 | 米10年 | FRED [`DGS10`](https://fred.stlouisfed.org/series/DGS10) | 同上 |
 | 日本国債10年物金利 | FRED [`IRLTLT01JPM156N`](https://fred.stlouisfed.org/series/IRLTLT01JPM156N) | 同上 |
 | VIX | FRED [`VIXCLS`](https://fred.stlouisfed.org/series/VIXCLS) | 同上 |

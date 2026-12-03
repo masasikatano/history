@@ -1,169 +1,5 @@
 [
   {
-    "start": "1929-10-24",
-    "end": "1933-03-04",
-    "title": "世界恐慌",
-    "series": [
-      "sp500"
-    ],
-    "source": "Federal Reserve History; NYSE crash week of 24 Oct 1929; US banking holiday March 1933",
-    "sourceUrl": "https://www.federalreservehistory.org/essays/great-depression"
-  },
-  {
-    "start": "1979-10-06",
-    "end": "1982-08-17",
-    "title": "ボルカー・ショック",
-    "series": [
-      "us10y",
-      "sp500"
-    ],
-    "source": "Fed Saturday Night Special 6 Oct 1979; 1980–82 recessions; Aug 1982 bull-market turn",
-    "sourceUrl": "https://www.federalreservehistory.org/essays/anti-inflation-measures"
-  },
-  {
-    "start": "1985-09-22",
-    "end": "1988-12-31",
-    "title": "プラザ合意後の円高",
-    "series": [
-      "usdjpy"
-    ],
-    "source": "Plaza Accord 22 Sep 1985; subsequent USD/JPY decline through late 1980s",
-    "sourceUrl": "https://www.federalreservehistory.org/essays/plaza-accord"
-  },
-  {
-    "start": "1987-10-19",
-    "end": "1987-12-31",
-    "title": "ブラックマンデー",
-    "series": [
-      "sp500",
-      "nikkei",
-      "japan_stock"
-    ],
-    "source": "19 Oct 1987 crash; recovery into year-end 1987",
-    "sourceUrl": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987"
-  },
-  {
-    "start": "1997-07-02",
-    "end": "1998-12-31",
-    "title": "アジア通貨危機",
-    "series": [
-      "nikkei",
-      "japan_stock",
-      "usdjpy"
-    ],
-    "source": "Thai baht float 2 Jul 1997; regional crisis through 1998",
-    "sourceUrl": "https://www.federalreservehistory.org/essays/asian-financial-crisis"
-  },
-  {
-    "start": "2000-03-10",
-    "end": "2002-10-31",
-    "title": "ITバブル崩壊",
-    "series": [
-      "sp500",
-      "nikkei",
-      "japan_stock",
-      "usdjpy",
-      "us10y"
-    ],
-    "source": "NASDAQ peak 10 Mar 2000; S&P 500 trough Oct 2002; associated FX and rate moves",
-    "sourceUrl": "https://www.federalreservehistory.org/essays/stock-market-crash-of-2000-02"
-  },
-  {
-    "start": "2003-05-19",
-    "end": "2003-09-11",
-    "title": "イラク戦争後の景気回復期待による金利上昇（2003）",
-    "series": [
-      "us10y"
-    ],
-    "source": "Easing of Iraq war risk and rising growth expectations; 10Y Treasury yield rise mid-2003",
-    "sourceUrl": "https://www.federalreserve.gov/econres/feds/the-effects-of-war-risk-on-us-financial-markets.htm"
-  },
-  {
-    "start": "2003-08-04",
-    "end": "2003-10-29",
-    "title": "イラク戦争後の円高リスクオフ（2003）",
-    "series": [
-      "usdjpy"
-    ],
-    "source": "Post-Iraq-war risk-off yen appreciation amid Middle East uncertainty",
-    "sourceUrl": "https://www.federalreserve.gov/econres/feds/the-effects-of-war-risk-on-us-financial-markets.htm"
-  },
-  {
-    "start": "2004-03-10",
-    "end": "2004-06-14",
-    "title": "2004年FRB利上げサイクル",
-    "series": [
-      "us10y"
-    ],
-    "source": "FOMC began raising the federal funds rate in June 2004; 10Y yield rise in anticipation",
-    "sourceUrl": "https://www.federalreserve.gov/econresdata/notes/feds-notes/2015/effects-of-fomc-communications-before-policy-tightening-in-1994-and-2004-20150924.html"
-  },
-  {
-    "start": "2005-09-06",
-    "end": "2005-12-07",
-    "title": "FRB利上げサイクル中の円安（2005）",
-    "series": [
-      "usdjpy"
-    ],
-    "source": "Fed tightening cycle and dollar strength; yen depreciation in late 2005",
-    "sourceUrl": "https://www.federalreserve.gov/econresdata/notes/feds-notes/2015/effects-of-fomc-communications-before-policy-tightening-in-1994-and-2004-20150924.html"
-  },
-  {
-    "start": "2007-12-14",
-    "end": "2008-03-27",
-    "title": "サブプライム危機初期の円高",
-    "series": [
-      "usdjpy"
-    ],
-    "source": "Subprime crisis triggers risk-off yen appreciation in late 2007 / early 2008",
-    "sourceUrl": "https://www.federalreservehistory.org/essays/financial-crisis-of-2008"
-  },
-  {
-    "start": "2008-09-15",
-    "end": "2009-03-09",
-    "title": "リーマン・ショック",
-    "series": [
-      "sp500",
-      "nikkei",
-      "japan_stock",
-      "usdjpy",
-      "us10y"
-    ],
-    "source": "Lehman Brothers bankruptcy 15 Sep 2008; S&P 500 trough 9 Mar 2009",
-    "sourceUrl": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath"
-  },
-  {
-    "start": "2009-03-12",
-    "end": "2009-06-18",
-    "title": "リーマン・ショック後の景気回復期待（2009）",
-    "series": [
-      "us10y"
-    ],
-    "source": "Risk-on recovery after the financial-crisis trough; 10Y Treasury yield rebound",
-    "sourceUrl": "https://www.federalreserve.gov/newsevents/speech/kohn20100513a.htm"
-  },
-  {
-    "start": "2010-04-23",
-    "end": "2012-07-26",
-    "title": "欧州債務危機",
-    "series": [
-      "sp500",
-      "us10y"
-    ],
-    "source": "First Greek EU/IMF programme request Apr 2010; ECB OMT speech 26 Jul 2012",
-    "sourceUrl": "https://www.ecb.europa.eu/press/key/date/2012/html/sp120726.en.html"
-  },
-  {
-    "start": "2012-09-27",
-    "end": "2013-05-23",
-    "title": "アベノミクスによる円安",
-    "series": [
-      "usdjpy"
-    ],
-    "source": "BOJ quantitative easing under Abenomics; yen depreciation from late 2012 to mid-2013",
-    "sourceUrl": "https://www.bis.org/publ/bppdf/bispap66g.pdf"
-  },
-  {
     "start": "2014-08-07",
     "end": "2015-01-21",
     "title": "追加緩和による円安（2014〜15年）",
@@ -198,8 +34,7 @@
     "end": "2017-04-21",
     "title": "チャイナ・ショック（2015）、上海サーキットブレーカー混乱（2016）",
     "series": [
-      "nikkei",
-      "japan_stock"
+      "nikkei"
     ],
     "source": "Shanghai stock market turbulence summer 2015; China slowdown spillovers to regional equities",
     "sourceUrl": "https://www.uscc.gov/sites/default/files/Research/China%E2%80%99s%20Stock%20Market%20Collapse%20and%20Government%E2%80%99s%20Response.pdf"
@@ -229,8 +64,7 @@
     "end": "2018-07-05",
     "title": "2018年の日経調整（円高・米金利上昇）",
     "series": [
-      "nikkei",
-      "japan_stock"
+      "nikkei"
     ],
     "source": "Nikkei correction amid yen appreciation and rising US Treasury yields in early 2018",
     "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/2018-07-mpr-part2.htm"
@@ -282,7 +116,6 @@
     "series": [
       "sp500",
       "nikkei",
-      "japan_stock",
       "usdjpy",
       "us10y"
     ],
@@ -294,8 +127,7 @@
     "end": "2021-08-20",
     "title": "コロナ第5波による日経調整（2021）",
     "series": [
-      "nikkei",
-      "japan_stock"
+      "nikkei"
     ],
     "source": "Nikkei correction during Japan's fifth COVID-19 wave in 2021 (summer peak of infections; Olympics-period restrictions and supply-chain strain)",
     "sourceUrl": "https://www.imf.org/en/Publications/WEO/Issues/2021/07/27/weo-update-july-2021"
@@ -306,8 +138,7 @@
     "title": "The Great Tightening",
     "series": [
       "sp500",
-      "nikkei",
-      "japan_stock"
+      "nikkei"
     ],
     "source": "Inflation surge and rapid Fed tightening; global equity bear market 2022",
     "sourceUrl": "https://www.federalreserve.gov/publications/2022-ar-monetary-policy.htm"
@@ -379,7 +210,6 @@
     "title": "令和のブラックマンデー",
     "series": [
       "nikkei",
-      "japan_stock",
       "usdjpy"
     ],
     "source": "BOJ hike 31 Jul 2024 and yen carry unwind; Nikkei record one-day drop 5 Aug 2024 (also called Reiwa Black Monday)",
@@ -420,8 +250,7 @@
     "end": "2025-04-09",
     "title": "トランプ関税ショック（2025）",
     "series": [
-      "nikkei",
-      "japan_stock"
+      "nikkei"
     ],
     "source": "Trump 'Liberation Day' reciprocal tariffs announced 2 Apr 2025; global equity crash; Nikkei trough 7 Apr; Trump paused most tariffs 9 Apr",
     "sourceUrl": "https://en.wikipedia.org/wiki/2025_stock_market_crash"
@@ -441,8 +270,7 @@
     "end": "2026-04-02",
     "title": "イラン戦争ショック（2026）",
     "series": [
-      "nikkei",
-      "japan_stock"
+      "nikkei"
     ],
     "source": "US–Israel strikes on Iran from 28 Feb 2026; Hormuz disruption and oil shock; Nikkei was among the hardest-hit major indices",
     "sourceUrl": "https://www.tradingview.com/news/invezz:faaed0905094b:0-from-best-to-worst-how-nikkei-s-2026-rally-collapsed-with-iran-war/"
@@ -452,8 +280,7 @@
     "end": "2026-08-04",
     "title": "キオクシア・コアウィーブ・CXMTショック",
     "series": [
-      "nikkei",
-      "japan_stock"
+      "nikkei"
     ],
     "source": "Nikkei peak 25 Jun 2026; AI/semiconductor unwind led by Kioxia (limit-down 28 Jul); Nikkei vs TOPIX divergence",
     "sourceUrl": "https://www.reuters.com/world/asia-pacific/japans-nikkei-slides-into-correction-zone-tech-selloff-middle-east-conflict-2026-07-17/"
