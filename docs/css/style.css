@@ -113,6 +113,13 @@ header h1 {
   margin: 0.4rem 0;
 }
 
+.event-list .summary {
+  color: var(--muted);
+  font-size: 0.85rem;
+  display: block;
+  margin-top: 0.25rem;
+}
+
 .event-list .when {
   color: var(--muted);
   font-size: 0.85rem;

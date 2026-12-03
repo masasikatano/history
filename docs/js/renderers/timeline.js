@@ -11,7 +11,9 @@ export function renderTimeline(events) {
   const sorted = [...events].filter((ev) => inView(ev.end)).sort((a, b) => a.start.localeCompare(b.start));
   sorted.forEach((ev) => {
     const li = document.createElement("li");
-    li.innerHTML = `<span class="when">${ev.start} 〜 ${ev.end}</span>${ev.title}`;
+    li.innerHTML =
+      `<span class="when">${ev.start} 〜 ${ev.end}</span>${ev.title}` +
+      (ev.summary ? `<span class="summary">${ev.summary}</span>` : "");
     list.appendChild(li);
   });
 }
