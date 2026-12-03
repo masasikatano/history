@@ -16,7 +16,8 @@ async function main() {
   const meta = await loadJson("data/meta.json");
   const events = await loadJson("data/events.json");
   renderFooter(meta);
-  renderTimeline(events);
+  const seriesNames = Object.fromEntries(meta.sources.map((s) => [s.id, s.name]));
+  renderTimeline(events, seriesNames);
 
   for (const id of SERIES_ORDER) {
     const series = await loadJson(`data/${id}.json`);

@@ -113,6 +113,22 @@ header h1 {
   margin: 0.4rem 0;
 }
 
+.event-list .tags {
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.event-list .tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  padding: 0.1rem 0.6rem;
+  margin-right: 0.3rem;
+  text-decoration: none;
+}
+
 .event-list .summary {
   color: var(--muted);
   font-size: 0.85rem;
