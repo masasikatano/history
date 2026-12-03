@@ -112,14 +112,14 @@
   },
   {
     "start": "2022-09-22",
-    "end": "2022-10-24",
-    "title": "24年ぶり円買い介入（2022）",
+    "end": "2023-02-02",
+    "title": "24年ぶり円買い介入と巻戻し（2022）",
     "series": [
       "usdjpy"
     ],
     "source": "First yen-buying intervention in 24 years on 22 Sep 2022; follow-up around 21–24 Oct 2022",
     "sourceUrl": "https://www.mof.go.jp/english/policy/international_policy/economic_report/",
-    "summary": "145円台への円安進行に対し政府・日銀が24年ぶりの円買い介入を実施"
+    "summary": "145円台への円安進行に対し政府・日銀が24年ぶりの円買い介入を実施。その後は米利上げ観測の後退もありドル買いの巻戻しで円高に転換"
   },
   {
     "start": "2023-04-05",
@@ -155,17 +155,6 @@
     "source": "Yen carry unwind and global risk-off; VIX spike ahead of the 5 Aug 2024 Nikkei crash / BOJ hike 31 Jul 2024 and yen carry unwind; Nikkei record one-day drop 5 Aug 2024 (also called Reiwa Black Monday)",
     "sourceUrl": "https://www.bis.org/publ/bisbull90.htm",
     "summary": "日銀利上げと米景気後退懸念で円高・株安が連鎖、日経平均が史上最大の下げ幅を記録"
-  },
-  {
-    "start": "2024-06-18",
-    "end": "2024-07-31",
-    "title": "円キャリー積み上がりによる円安（2024）",
-    "series": [
-      "usdjpy"
-    ],
-    "source": "Yen-funded carry build-up; USD/JPY rose through 160 in June–July 2024 as the US–Japan rate gap stayed wide",
-    "sourceUrl": "https://www.bis.org/publ/bisbull90.htm",
-    "summary": "日米金利差を背景に円売り・ドル買い（円キャリー）が膨らみ円安が進行"
   },
   {
     "start": "2024-09-27",
